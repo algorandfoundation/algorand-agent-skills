@@ -68,20 +68,21 @@ Links:
 - GitHub (Haystack Router SDK): https://github.com/TxnLab/haystack-js
 - GitHub (Agent Skills for Haystack Router): https://github.com/TxnLab/skills
 
-### Vestige
+### Vestige (sunset 31 December 2026)
 
-Vestige is an all-in-one DeFi platform on Algorand that includes:
+Vestige is an all-in-one DeFi platform on Algorand: a swap aggregator, portfolio tracking, price charts and asset discovery for Algorand Standard Assets (ASAs). Vestige Labs announced that Vestige shuts down on 31 December 2026: the vestige.fi website, the Vestige API (`api.vestigelabs.org`), the swap aggregator and related services go offline, and after that date all API endpoints stop responding. Do not use the Vestige API in new code. Vaulted assets stay accessible through the legacy frontend at https://legacy.vestige.fi.
 
-- A powerful swap aggregator that finds the best rates by routing trades across multiple Algorand DEXes (like Tinyman, Pact, Folks Finance integrations, etc.)
-- Portfolio tracking
-- Price charting and asset discovery for Algorand Standard Assets (ASAs)
-- Trending ASA explorer and analytics tools
+Independent APIs that serve Vestige v4-style paths and responses, for migrating existing integrations (check each one's route coverage, parameter behaviour and rate limits before relying on it):
+
+- Nodely vestleg API: documents the full v4 route set, including pools, swaps and the swap aggregator. Base URL: https://vestleg.api.nodely.io (docs: https://nodely.io/docs/vestige)
+- ASA Stats: `GET /assets/price` only. Base URL: https://www.asastats.com/api/vestige
+
+For swap routing, see Haystack Router (Haystack section) and Folks Router (Folks Finance section) above.
 
 Links:
-- Vestige Website: https://vestige.fi/
+- Shutdown announcement: https://x.com/vestigefi/status/2121649358982509001
 - Vestige X Account: https://x.com/vestigefi
-- Vestige API: https://api.vestigelabs.org/docs
-- GitHub (Vestige Widgets): https://github.com/vestigefi/widgets
+- Legacy frontend (vaulted assets): https://legacy.vestige.fi
 - GitHub (Vestige Known ASA Wallets): https://github.com/vestigefi/KnownAssetWallets
 
 ### AlphaArcade
