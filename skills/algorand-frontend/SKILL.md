@@ -80,11 +80,13 @@ function ContractInteraction() {
 5. **Check `isReady` before rendering wallet state** — prevents SSR hydration mismatches in Next.js, Nuxt, and SvelteKit
 6. **Trigger signing from direct user interaction** — button clicks, not timers or effects. Some wallets (especially mobile) block or silently fail signing from `useEffect`/`onMount`/`setTimeout`
 7. **Never use hook-returned clients as effect/callback dependencies** — `client` and `algorand` from custom hooks are new references on every wallet state change. Use refs for data fetching in effects (see Example 11 in frontend-examples.md)
+8. **Support Falcon (post-quantum) accounts** — they need a higher fee and sign with `pqsig`, not `sig` (see falcon-accounts.md)
 
 ## Reference Guide
 
 - [wallet-integration.md](./references/wallet-integration.md) — Framework adapters, wallet providers, network config, useNetwork(), pre-built UI, gotchas
 - [frontend-examples.md](./references/frontend-examples.md) — Complete code examples for common patterns
+- [falcon-accounts.md](./references/falcon-accounts.md) — Falcon-1024 (Pera Quantum) accounts: detection, fees, wallet fee raises, sign-in, pqsig verification, testing
 
 ## Canonical Example Repos
 
